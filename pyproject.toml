@@ -10,7 +10,8 @@ ignore = [
   "E722",         # Allow bare except
   "E501",         # Allow long lines
   "E302", "E305", # Prevents mandatory double blank lines
-  "E303"
+  "E303",
+  "E402"          # Ignore 'Module level import not at top of file' rules
 ]
 
 [tool.ruff.lint.isort]
