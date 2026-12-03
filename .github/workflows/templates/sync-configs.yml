@@ -22,7 +22,8 @@ jobs:
 
       - name: Download latest config files
         run: |
-          curl -o .clang-format https://raw.githubusercontent.com/james-beans/james-beans/refs/heads/main/.clang-format
+          curl -fsSL -o .clang-format https://raw.githubusercontent.com/james-beans/james-beans/refs/heads/main/.clang-format
+          curl -fsSL -o .gitattributes https://raw.githubusercontent.com/james-beans/james-beans/refs/heads/main/.gitattributes
 
       - name: Configure Git Identity
         run: |
@@ -41,7 +42,7 @@ jobs:
             git add .
             git commit -m "${{ env.COMMIT_TITLE }}" -m "- Synced config files from 'james-beans/james-beans'"
 
-            git pull --rebase origin main
+            git pull --rebase --autostash origin main
             git push origin HEAD:main
           else
             echo "No syncs needed."
