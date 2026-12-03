@@ -44,9 +44,18 @@
 *.nas  linguist-language=assembly
 *.fasm linguist-language=assembly
 *.fas  linguist-language=assembly
+*.masm linguist-language=assembly
+*.mas  linguist-language=assembly
+*.gasm linguist-language=assembly
+*.gas  linguist-language=assembly
 *.inc  linguist-language=assembly
 *.s    linguist-language=assembly
 *.S    linguist-language=assembly
+
+# QBE (*.ssa files) don't have a linguist option, so the closest I've found is Assembly
+*.ssa linguist-language=assembly
+
+*.ll linguist-language=LLVM
 
 *.c   linguist-language=c
 *.h   linguist-language=c
